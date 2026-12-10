@@ -3,44 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f2ed">
+  <meta name="theme-color" content="#100c0e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shibil Haq | Systems &amp; Software Engineering">
+  <meta property="og:description" content="IT systems, software quality, and connected infrastructure in Doha, Qatar.">
+  <meta property="og:url" content="https://shibilhaq.github.io/">
+  <meta property="og:image" content="https://shibilhaq.github.io/portfolio-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://shibilhaq.github.io/">
   <meta name="description" content="Portfolio of Shibil Haq, IT Software Systems and Network Engineer in Doha, Qatar.">
   <title>Shibil Haq — Systems, Software &amp; Network Engineering</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-shell">
     <header class="topbar">
       <a class="wordmark" href="#home" aria-label="Shibil Haq home"><span class="wordmark-mark">SH</span><span>SHIBIL HAQ</span></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav id="main-nav" class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Selected work</a><a href="#contact" class="nav-contact">Get in touch </a>
       </nav>
     </header>
 
-    <main>
-      <section class="hero" id="home">
+    <main id="main">
+      <section class="hero" id="home" data-scene="hero">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> BASED IN DOHA, QATAR <span class="eyebrow-line"></span> OPEN TO WHAT’S NEXT</p>
-          <h1>Making complex<br><span>systems work.</span></h1>
-          <p class="hero-intro">I’m Shibil, an IT systems and network engineer focused on reliable software, connected infrastructure, and the people who depend on them.</p>
-          <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work <span>↓</span></a><a class="text-link" href="mailto:Shibilhaqned@gmail.com">Let’s talk <span>↗</span></a></div>
-          <div class="hero-meta"><span>IT SYSTEMS &amp; NETWORK ENGINEERING</span><span>01 / 04</span></div>
+          <p class="eyebrow">Doha, Qatar</p>
+          <h1>Shibil<br><em>Haq.</em></h1>
+          <p class="hero-title">IT Software Systems &amp; Network Engineer</p>
+          <p class="hero-intro">I make complex systems work, from software quality and enterprise platforms to connected infrastructure.</p>
+          <div class="hero-actions"><a class="button magnetic" href="#work">Explore my work</a><a class="text-link" href="mailto:Shibilhaqned@gmail.com">Let’s talk</a></div>
         </div>
-        <div class="hero-visual" aria-label="Abstract illustration of connected systems">
-          <div class="visual-top"><span>FIELD NOTES</span><span>25°17′ N&nbsp; 51°32′ E</span></div>
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-          <div class="core"><span class="core-label">SYSTEM<br>STATUS</span><strong>ONLINE</strong><i></i></div>
-          <div class="node node-a"><span>01</span>INFRASTRUCTURE<i></i></div>
-          <div class="node node-b"><span>02</span>APPLICATIONS<i></i></div>
-          <div class="node node-c"><span>03</span>INTEGRATION<i></i></div>
-          <div class="signal signal-a"></div><div class="signal signal-b"></div><div class="signal signal-c"></div>
-          <div class="visual-bottom"><span>CONNECTED, BY DESIGN</span><span class="visual-mark">✳</span></div>
-        </div>
+        <figure class="scene-stage" id="hero-stage">
+          <div class="scene-poster" aria-hidden="true"><div class="fallback-orbit"></div><div class="fallback-core"></div></div>
+          <div class="scene-mount" aria-hidden="true"></div>
+          <figcaption><span>Systems integration</span><button type="button" class="scene-control" hidden aria-label="Rotate the 3D model">Rotate model</button></figcaption>
+        </figure>
       </section>
 
       <section class="metrics" aria-label="Career highlights">
@@ -51,40 +54,71 @@
       </section>
 
       <section class="about section-pad" id="about">
-        <div class="section-label"><span>01</span> / A LITTLE ABOUT ME</div>
-        <div class="about-content"><h2>Bridging software<br>and the <em>real world.</em></h2><div class="about-text"><p>I work where software meets infrastructure: supporting enterprise platforms, validating applications, and keeping connected systems dependable in high-security environments.</p><p>My experience spans government operations in Qatar, software quality assurance, and applied machine learning. I bring a hands-on approach to troubleshooting, a careful eye for detail, and a strong belief that good technology should work quietly and consistently.</p><a class="arrow-link" href="https://www.linkedin.com/in/shibil-haq" target="_blank" rel="noreferrer">More about my background <span>↗</span></a></div></div>
-        <div class="capability-row"><span>WHAT I BRING</span><div><span>Systems administration</span><span>Software QA</span><span>Networked infrastructure</span><span>API testing</span><span>Incident response</span><span>SQL &amp; reporting</span></div></div>
+        <p class="section-label">A Little About Me</p>
+        <div class="about-content"><h2>Bridging software<br>and the <em>real world.</em></h2><div class="about-text"><p>I work where software meets infrastructure: supporting enterprise platforms, validating applications, and keeping connected systems dependable in high-security environments.</p><p>My experience spans government operations in Qatar, software quality assurance, and applied machine learning. I bring a hands-on approach to troubleshooting, a careful eye for detail, and a strong belief that good technology should work quietly and consistently.</p><a class="arrow-link" href="https://www.linkedin.com/in/shibil-haq" target="_blank" rel="noreferrer">More about my background </a></div></div>
+        
       </section>
 
-      <section class="experience section-pad" id="experience">
-        <div class="section-label"><span>02</span> / EXPERIENCE</div>
+      <section class="experience section-pad" id="experience" data-scene="experience">
+        <p class="section-label">Experience</p>
         <div class="section-heading"><h2>Work that<br><em>keeps things moving.</em></h2><p>Supporting critical systems, improving quality, and helping teams deliver with confidence.</p></div>
         <div class="timeline">
-          <article class="job"><div class="job-date">OCT 2025 — NOW</div><div class="job-main"><div class="job-title-row"><h3>IT Software Systems &amp; Network Engineer</h3><span class="job-type">GOVERNMENT PROJECTS</span></div><p class="company">Mannai Corporation <span>·</span> Doha, Qatar</p><p class="job-desc">Support software, surveillance, and network infrastructure across Public Prosecution, MOI Border Projects, and Coast Guard facilities. Configure and troubleshoot CCTV, NVR, ANPR, and access-control platforms; administer Active Directory and monitor virtualized environments.</p><div class="tags"><span>Enterprise systems</span><span>ANPR integration</span><span>Active Directory</span><span>VMware</span></div></div></article>
-          <article class="job"><div class="job-date">JUN 2024 — NOV 2025</div><div class="job-main"><div class="job-title-row"><h3>Software Testing Engineer</h3><span class="job-type">QUALITY ENGINEERING</span></div><p class="company">Side Bangalore <span>·</span> Bangalore, India</p><p class="job-desc">Tested more than 100 applications across mobile, console, PC, and enterprise platforms. Validated REST APIs, built regression coverage, and partnered with Agile teams delivering 7–8 releases per month. Recognized as Employee of the Quarter four times.</p><div class="tags"><span>Postman</span><span>Selenium</span><span>Jira</span><span>TestRail</span></div></div></article>
-          <article class="job"><div class="job-date">OCT 2023 — MAY 2024</div><div class="job-main"><div class="job-title-row"><h3>Machine Learning Intern</h3><span class="job-type">APPLIED ML &amp; IOT</span></div><p class="company">Celestial V Solutions <span>·</span> Bangalore, India</p><p class="job-desc">Developed an IoT-enabled food freshness monitoring solution, using sensor data and a Support Vector Classifier to predict freshness with approximately 85% accuracy.</p><div class="tags"><span>Python</span><span>Machine learning</span><span>IoT</span><span>Data preparation</span></div></div></article>
+          <details class="job" open><summary><span class="job-date">OCT 2025 — NOW</span><span class="job-role">IT Software Systems &amp; Network Engineer</span><span class="job-type">GOVERNMENT PROJECTS</span></summary><div class="job-main"><p class="company">Mannai Corporation <span>·</span> Doha, Qatar</p><p class="job-desc">Support software, surveillance, and network infrastructure across Public Prosecution, MOI Border Projects, and Coast Guard facilities. Configure and troubleshoot CCTV, NVR, ANPR, and access-control platforms; administer Active Directory and monitor virtualized environments.</p><div class="tags"><span>Enterprise systems</span><span>ANPR integration</span><span>Active Directory</span><span>VMware</span></div></div></details>
+          <details class="job" open><summary><span class="job-date">JUN 2024 — NOV 2025</span><span class="job-role">Software Testing Engineer</span><span class="job-type">QUALITY ENGINEERING</span></summary><div class="job-main"><p class="company">Side Bangalore <span>·</span> Bangalore, India</p><p class="job-desc">Tested more than 100 applications across mobile, console, PC, and enterprise platforms. Validated REST APIs, built regression coverage, and partnered with Agile teams delivering 7–8 releases per month. Recognized as Employee of the Quarter four times.</p><div class="tags"><span>Postman</span><span>Selenium</span><span>Jira</span><span>TestRail</span></div></div></details>
+          <details class="job" open><summary><span class="job-date">OCT 2023 — MAY 2024</span><span class="job-role">Machine Learning Intern</span><span class="job-type">APPLIED ML &amp; IOT</span></summary><div class="job-main"><p class="company">Celestial V Solutions <span>·</span> Bangalore, India</p><p class="job-desc">Developed an IoT-enabled food freshness monitoring solution, using sensor data and a Support Vector Classifier to predict freshness with approximately 85% accuracy.</p><div class="tags"><span>Python</span><span>Machine learning</span><span>IoT</span><span>Data preparation</span></div></div></details>
+        </div>
+      </section>
+
+      <section class="skills section-pad" id="skills" data-scene="skills">
+        <p class="section-label">Technical skills</p>
+        <div class="section-heading"><h2>Connected <em>expertise.</em></h2></div>
+        <div class="skills-layout">
+          <figure class="scene-stage scene-small" id="skills-stage">
+            <div class="scene-poster" aria-hidden="true"><div class="fallback-orbit"></div><div class="fallback-core"></div></div>
+            <div class="scene-mount" aria-hidden="true"></div>
+            <figcaption>Systems, software, and data</figcaption>
+          </figure>
+          <div class="skills-list">
+            <details open data-skill="0"><summary>Infrastructure &amp; integration</summary><p>Systems administration, networked infrastructure, incident response, Active Directory, VMware, ELV and IP systems, CCTV, NVR, ANPR, access control and video management.</p></details>
+            <details data-skill="1"><summary>Software &amp; quality</summary><p>Software QA, API testing, regression testing, web development, Postman, Selenium, Jira, TestRail, Rasa and Flask.</p></details>
+            <details data-skill="2"><summary>Data &amp; applied AI</summary><p>SQL and reporting, MySQL, Python, IoT, data preparation, machine learning and Support Vector Classification.</p></details>
+          </div>
         </div>
       </section>
 
       <section class="work section-pad" id="work">
-        <div class="section-label"><span>03</span> / SELECTED WORK</div>
+        <p class="section-label">Selected Work</p>
         <div class="section-heading"><h2>Curiosity, put<br><em>into practice.</em></h2><p>A few projects that connect data, software, and practical problems.</p></div>
         <div class="project-grid">
-          <article class="project project-featured"><div class="project-art freshness-art"><div class="art-top"><span>PROJECT / 01</span><span>ML × IOT</span></div><div class="fruit-shape"><span class="fruit-leaf"></span><span class="fruit-glint"></span></div><div class="data-readout"><span>FRESHNESS INDEX</span><strong>85<small>%</small></strong><div class="readout-bar"><i></i></div><span>CLASSIFIER CONFIDENCE</span></div><div class="art-bottom"><span>SENSOR DATA → PREDICTION</span><span>↗</span></div></div><div class="project-info"><div><p class="project-kicker">MACHINE LEARNING · IOT</p><h3>Freshness of Food Detection</h3></div><p>Sensor data meets machine learning to estimate food freshness in real time. Built and evaluated an SVC model, reaching approximately 85% prediction accuracy.</p></div></article>
-          <article class="project"><div class="project-art chatbot-art"><div class="art-top"><span>PROJECT / 02</span><span>CONVERSATIONAL AI</span></div><div class="chat-window"><div class="chat-head"><i></i><span>CARE ASSISTANT</span><b>•••</b></div><div class="bubble bubble-user">I’ve had a headache since yesterday.</div><div class="bubble bubble-bot"><span>Let’s understand a little more.</span><div class="bubble-pills"><i>How severe?</i><i>Other symptoms?</i></div></div><div class="chat-input">Type a message <span>↑</span></div></div><div class="art-bottom"><span>INTENT → UNDERSTANDING → RESPONSE</span><span>↗</span></div></div><div class="project-info"><div><p class="project-kicker">RASA · FLASK</p><h3>AI Healthcare Chatbot</h3></div><p>Designed conversational flows, intents, and response actions for a team-built healthcare assistant, coordinating development from idea through validation.</p></div></article>
-          <article class="project"><div class="project-art farm-art"><div class="art-top"><span>PROJECT / 03</span><span>DATABASE SYSTEMS</span></div><div class="farm-ui"><div class="farm-sidebar"><b>FIELD<span>OS</span></b><i></i><i></i><i></i><i></i></div><div class="farm-main"><span>FARM OVERVIEW</span><strong>Good morning, farmer.</strong><div class="farm-cards"><i><small>ACTIVE CROPS</small><b>12</b></i><i><small>THIS SEASON</small><b>2024</b></i></div><div class="crop-row"><span>Wheat</span><i><b></b></i><em>Growing</em></div><div class="crop-row"><span>Tomato</span><i><b></b></i><em>Harvest</em></div></div></div><div class="art-bottom"><span>DATA, ORGANIZED FOR THE FIELD</span><span>↗</span></div></div><div class="project-info"><div><p class="project-kicker">SQL · DBMS</p><h3>Farm Management System</h3></div><p>A database-driven farm management application built to organize core records and demonstrate practical SQL operations and data management.</p></div></article>
+          <article class="project project-featured"><figure class="project-art freshness-art">
+      <div class="device desktop-device" aria-hidden="true"><div class="device-screen"><small>Food freshness</small><strong>SVC prediction</strong><div class="device-diagram"><i></i><i></i><i></i></div><span>Sensor input</span></div></div>
+      <div class="device mobile-device" aria-hidden="true"><div class="device-screen"><small>Workflow</small><strong>≈85% prediction accuracy</strong><div class="device-diagram"><i></i><i></i><i></i></div></div></div>
+      <figcaption>Illustrative workflow</figcaption>
+    </figure><div class="project-info"><div><p class="project-kicker">MACHINE LEARNING · IOT</p><h3>Freshness of Food Detection</h3></div><p>Sensor data meets machine learning to estimate food freshness in real time. Built and evaluated an SVC model, reaching approximately 85% prediction accuracy.</p></div><details class="case-study"><summary>Project overview</summary><p>Collected sensor inputs and used them to train and evaluate a classifier. The project explored whether connected sensors could support real-time freshness estimates.</p><p class="stack">Python · IoT sensors · Support Vector Classifier</p></details></article>
+          <article class="project"><figure class="project-art chatbot-art">
+      <div class="device desktop-device" aria-hidden="true"><div class="device-screen"><small>Healthcare chatbot</small><strong>Rasa dialogue</strong><div class="device-diagram"><i></i><i></i><i></i></div><span>User intent</span></div></div>
+      <div class="device mobile-device" aria-hidden="true"><div class="device-screen"><small>Workflow</small><strong>Flask response action</strong><div class="device-diagram"><i></i><i></i><i></i></div></div></div>
+      <figcaption>Illustrative workflow</figcaption>
+    </figure><div class="project-info"><div><p class="project-kicker">RASA · FLASK</p><h3>AI Healthcare Chatbot</h3></div><p>Designed conversational flows, intents, and response actions for a team-built healthcare assistant, coordinating development from idea through validation.</p></div><details class="case-study"><summary>Project overview</summary><p>Mapped user intents to conversational flows and response actions. Coordinated the team’s implementation and validation of the assistant.</p><p class="stack">Rasa · Flask</p></details></article>
+          <article class="project"><figure class="project-art farm-art">
+      <div class="device desktop-device" aria-hidden="true"><div class="device-screen"><small>Farm management</small><strong>SQL queries</strong><div class="device-diagram"><i></i><i></i><i></i></div><span>Core records</span></div></div>
+      <div class="device mobile-device" aria-hidden="true"><div class="device-screen"><small>Workflow</small><strong>Organized farm data</strong><div class="device-diagram"><i></i><i></i><i></i></div></div></div>
+      <figcaption>Illustrative workflow</figcaption>
+    </figure><div class="project-info"><div><p class="project-kicker">SQL · DBMS</p><h3>Farm Management System</h3></div><p>A database-driven farm management application built to organize core records and demonstrate practical SQL operations and data management.</p></div><details class="case-study"><summary>Project overview</summary><p>Organized core farm records into a database-backed application and used SQL operations to manage the stored data.</p><p class="stack">SQL · DBMS</p></details></article>
         </div>
       </section>
 
       <section class="education section-pad">
-        <div class="section-label"><span>04</span> / LEARNING</div>
-        <div class="learning-grid"><div><h2>Always building<br><em>the next layer.</em></h2><p>Strong fundamentals, with room to keep growing.</p></div><div class="learning-items"><div class="learning-item"><span>2024 — IN PROGRESS</span><strong>M.Sc. Data Science</strong><small>KARE, India</small></div><div class="learning-item"><span>2020 — 2024</span><strong>B.E. Computer Science Engineering</strong><small>Visvesvaraya Technological University · CGPA 7.3</small></div><div class="learning-item certs"><span>SELECTED CERTIFICATIONS</span><strong>DBMS · NPTEL / IIT Kharagpur</strong><small>AWS Cloud Practitioner Essentials · Agile &amp; Scrum · MySQL &amp; SQL</small></div></div></div>
+        <p class="section-label">Learning</p>
+        <div class="learning-grid"><div><h2>Always building<br><em>the next layer.</em></h2><p>Strong fundamentals, with room to keep growing.</p></div><div class="learning-items"><div class="learning-item"><span>2024 — IN PROGRESS</span><strong>M.Sc. Data Science</strong><small>KARE, India</small></div><div class="learning-item"><span>2020 — 2024</span><strong>B.E. Computer Science Engineering</strong><small>Visvesvaraya Technological University · CGPA 7.3</small></div></div></div>
+        <div class="certifications"><h3>Selected certifications</h3><ul><li><strong>DBMS</strong><span>NPTEL / IIT Kharagpur</span></li><li><strong>AWS Cloud Practitioner Essentials</strong></li><li><strong>Agile &amp; Scrum</strong></li><li><strong>MySQL &amp; SQL</strong></li></ul></div>
       </section>
 
-      <section class="contact section-pad" id="contact"><div class="contact-orbit" aria-hidden="true"></div><div class="section-label"><span>05</span> / YOUR NEXT PROJECT</div><div class="contact-inner"><p class="eyebrow">HAVE A CHALLENGE IN MIND?</p><h2>Let’s make it<br><em>work better.</em></h2><a class="button button-light" href="mailto:Shibilhaqned@gmail.com">Start a conversation <span>↗</span></a><div class="contact-details"><a href="mailto:Shibilhaqned@gmail.com">Shibilhaqned@gmail.com</a><a href="tel:+97471701318">+974 7170 1318</a><a href="https://www.linkedin.com/in/shibil-haq" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></section>
+      <section class="contact section-pad" id="contact"><div class="contact-orbit" aria-hidden="true"></div><p class="section-label">Your Next Project</p><div class="contact-inner"><h2>Let’s make it<br><em>work better.</em></h2><a class="button magnetic" href="mailto:Shibilhaqned@gmail.com">Start a conversation</a><a class="button secondary" href="resume.html" download>Download résumé</a><div class="contact-details"><a href="mailto:Shibilhaqned@gmail.com">Shibilhaqned@gmail.com</a><a href="tel:+97471701318">+974 7170 1318</a><a href="https://www.linkedin.com/in/shibil-haq" target="_blank" rel="noreferrer">LinkedIn</a></div></div></section>
     </main>
 
-    <footer class="footer"><a class="wordmark" href="#home"><span class="wordmark-mark">SH</span><span>SHIBIL HAQ</span></a><span>BUILT WITH CARE IN DOHA <i>✳</i></span><span>© <span id="year">2026</span> SHIBIL HAQ</span></footer>
+    <footer class="footer"><a class="wordmark" href="#home"><span class="wordmark-mark">SH</span><span>SHIBIL HAQ</span></a><span>© <span id="year">2026</span> SHIBIL HAQ</span></footer>
   </div>
 </body>
 </html>
+
